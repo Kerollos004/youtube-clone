@@ -1,0 +1,87 @@
+header{
+    width: 100%;
+    height: 80px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 5;
+    padding: 0 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 0 15px black;
+    background-color: white;
+} 
+header h3{
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+header .icon{
+    font-size: 30px;
+    color: red;
+}
+.input-box{
+    width: 50%;
+    display: grid;
+    grid-template-columns: 95% 5%;
+    align-items: center;
+}
+.input-box input {
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+.input-box i{
+    padding: 10px 15px;
+    border: 1px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.input-box input:focus{
+    box-shadow: 0 0 10px rgb(87, 36, 136);
+}
+.input-box i:hover , .icons i:hover{
+    color: white;
+    background-color: black;
+}
+.icons{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.icons i  {
+    padding: 8px;
+    border-radius: 50%;
+    border: 1px solid black;
+    font-size: 19px;
+}
+.icons span {
+    padding: 8px 15px;
+    font-size: 19px;
+    color: white;
+    background-color: rgb(87, 36, 136);
+    border-radius: 50%;
+}
+.menu-btn{
+    display: none;
+}
+
+@media(max-width:768px){
+    header{
+        padding: 15px;
+    }
+    .input-box{
+        display: none;
+    }
+    .menu-btn{
+        display: block;
+    }
+    header .icons i{
+        font-size: 16px;
+    }
+}
